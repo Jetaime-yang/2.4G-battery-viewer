@@ -22,6 +22,17 @@
 `config.json` 里那台不在时（比如换了个接收器），工具会按槽位去找上面这几台已支持的设备，
 命中就临时接管并在来源里标注「自动识别为 …」，不会改你的配置。
 
+## 预览
+
+展开态（鼠标 78% / 耳机 25%）：
+
+![展开态](preview-island.png)
+
+收起态与静默收进顶部：
+
+![收起态](preview-island-compact.png)
+![静默收进顶部](preview-island-docked.png)
+
 ## 三种形态
 
 ```powershell
