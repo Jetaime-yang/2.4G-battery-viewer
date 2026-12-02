@@ -1,0 +1,13 @@
+# 本机运行时（Tcl/Tk 脚本库随精简 Python，体积大，不入库）
+runtime/
+
+# Python 缓存
+__pycache__/
+*.py[cod]
+
+# 本机配置：包含个人设备列表 / 窗口位置
+config.json
+
+# 临时文件
+*.log
+_gh_*.txt

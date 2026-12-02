@@ -1,0 +1,21 @@
+{
+  "interval_sec": 60,
+  "devices": {
+    "mouse": {
+      "name": "无线鼠标",
+      "vid": "373B",
+      "pid": "1216",
+      "usage_page": "FF05",
+      "protocol": "nordic"
+    },
+    "headset": {
+      "name": "无线耳机",
+      "vid": "3654",
+      "pid": "6901",
+      "usage_page": null,
+      "protocol": "jlrcsp"
+    }
+  },
+  "calibration": {},
+  "island_autohide": true
+}
